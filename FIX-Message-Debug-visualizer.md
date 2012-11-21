@@ -3,9 +3,9 @@ This project provides Visual Studio Debug Visualizer that makes debugging FIX co
 
 ### Features
  * Automatically loads proper [[QuickFIX/n |https://github.com/connamara/quickfixn]] [[dictionaries |https://github.com/connamara/quickfixn/tree/master/spec/fix]] based on BeginString
- * Supports custom fix dictionaries (by modifying the default dictionary)
- * Displays enumeration values
- * Supports Fix Tag Groups
+ * Supports custom dictionaries (by modifying the default dictionary)
+ * Displays enumeration values (even multi values)
+ * Supports (recursive) FIX Tag Groups
 
 ### Requirements
 

@@ -1,3 +1,11 @@
+### Summary
+This project provides Visual Studio Debug Visualizer that makes debugging FIX code easier. This project is based on [[QuickFIX/n |https://github.com/connamara/quickfixn]]. Actually, it is based on  [[my fork |https://github.com/unclepaul84/quickfixn]] of it, because some changes needed to be made to make visualizer code work.
+
+### Features
+ * Loads [[QuickFIX/n |https://github.com/connamara/quickfixn]] [[dictionaries |https://github.com/connamara/quickfixn/tree/master/spec/fix]] based on BeginString
+ * Displays enumeration values
+ * Supports Fix Tag Groups
+
 ### Requirements
 
 * Visual Studio 2010

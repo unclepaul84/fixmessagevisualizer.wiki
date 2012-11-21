@@ -13,9 +13,9 @@ This project provides Visual Studio Debug Visualizer that makes debugging FIX co
 
 ### Installation 
 
-* Download https://github.com/downloads/unclepaul84/fixmessagevisualizer/FixMessageDebugVisualizer.zip
+1. Download https://github.com/downloads/unclepaul84/fixmessagevisualizer/FixMessageDebugVisualizer.zip
 
-* Copy contents to My Documents\VisualStudioVersion\Visualizers
+2. Copy contents to My Documents\VisualStudioVersion\Visualizers
 
 ***
 

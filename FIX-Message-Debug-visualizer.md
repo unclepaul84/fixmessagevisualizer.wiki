@@ -22,4 +22,4 @@ This project provides Visual Studio Debug Visualizer that makes debugging FIX co
 
 [[https://cloud.github.com/downloads/unclepaul84/fixmessagevisualizer/FixVisualizer.png]]
 
-[[https://cloud.github.com/downloads/unclepaul84/fixmessagevisualizer/FixVisualizer2.png]]
+[[https://cloud.github.com/downloads/unclepaul84/fixmessagevisualizer/FixVisulizer2.png]]
